@@ -1,0 +1,187 @@
+/* Repiticoes */
+.btn{
+  outline: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+
+  &:active{
+    transform: translateY(2px);
+  } 
+}
+/* Fim */
+.container{
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* Define duas colunas proporcionais */
+  gap: 1rem; /* Adiciona um espaçamento entre as colunas */
+  /* width: 100%; */
+}
+
+/* **** Form == Camp do formaulario **** */
+form {
+  width: 100%;
+  background-color: white;
+  border-radius: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.campo-input {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  & label{
+    font-size: 1.2rem;
+  }
+
+  & .input{
+    display: flex;
+    border: 1px solid #cfcccc;
+    border-radius: 10px;
+
+    & input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 10px;
+      border: none; 
+      background-color: #fff;
+      color: #333;
+      outline: none;
+      font-size: 1.2rem;
+    }
+    & button{
+      padding: 5px 10px;
+      color: rgb(251, 103, 103);
+      font-weight: 700;
+      font-size: 1.5rem;
+      border-bottom-right-radius: 10px;
+      border-top-right-radius: 10px;
+      background-color: #fff;
+      border: none;
+      border-left: 1px solid #ccc;
+      cursor: pointer;
+
+      &.hidden{
+        display: none;
+      }
+    }
+  }
+}
+
+.campo-btn{
+  width: 100%;
+
+  & input{
+    padding: 15px 55px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #336699;
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.8rem;
+  }
+}
+.error-msm{
+  /* width: 100%; */
+  background-color: rgb(203, 201, 201);
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  display: block;
+
+  &.hidden{
+    display: none;
+  }
+
+  & h3{
+    color: #262626;
+    font-weight: 900;
+    font-size: 1rem;
+  }
+  & label{
+    color: #454444;
+    font-weight: 900;
+    font-size: 0.8rem;
+  }
+}
+
+/* **** Galeria == Camp d exibixao da imagem **** */
+aside{
+  /* display: flex;
+  flex-direction: column; */
+  display: none;
+  gap: 0px;
+  border: 1px solid #cfcccc;
+
+  &.active{
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+aside header{
+  background-color: #cecaca;
+  padding: 5px; 
+  display: flex;
+  justify-content: space-between;
+
+  & label{
+    font-size: 1.7rem;
+  }
+
+  & .conttrols{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+
+    & .btns{
+      padding: 5px 10px;
+        border: 1px solid #999;
+      border-radius: 5px;
+    }
+  }
+}
+
+aside .imgs{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 5px;
+}
+
+aside .imgs article{
+  position: relative;
+
+  & img{
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  &  .topright {
+    position: absolute;
+    top: 2px;
+    right: 5px;
+    font-size: 20px;
+
+    & .close_btn{
+      border-radius: 50%;
+      font-size: 0.9rem;
+      color: #fff;
+      background-color: #f00;
+      opacity: 0.5;
+
+      &:hover{
+        opacity: 1;
+      }
+    }
+  }
+}
+
+/* Meida */
+@media (max-width: 768px) { /* A partir de 768px, as colunas se empilham */
+  .container {
+    grid-template-columns: 1fr; /* Uma única coluna em telas menores */
+  }
+}

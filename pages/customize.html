@@ -1,0 +1,51 @@
+
+<div class="container">
+  <form action="">
+        <div class="campo-input">
+          <label for="url">Url*</label>
+          <div class="input">
+            <input type="url" id="urlCustomize" 
+            placeholder="Introduza o seu url" value=""/>
+            <button type="button" id="btnPasteCustomize"><img src="img/paste.svg" alt="paste"/></button>
+            <button type="button" id="btnSweepCustomize" class="hidden">x</button>
+          </div>
+        </div>
+        <div class="campo-input">
+          <label for="inicio">Min</label>
+          <div class="input">
+            <input type="number" id="urlMinCustom" min="1" placeholder="??" value="1"/>
+          </div>
+        </div>
+        <div class="campo-input">
+          <label for="fim">Max</label>
+          <div class="input">
+            <input type="number" id="urlMaxCustom" min="1" placeholder="??" value="1"/>
+          </div>
+        </div>
+        <div class="campo-btn">
+          <input type="button" id="load_btn_customize" class="btn"
+            value="Carregar"/>
+        </div>
+        <div class="error-msm hidden" id="errorMsmCustom">
+          <label>Loading....</label>
+        </div>
+  </form>
+
+  <aside> 
+    <header>
+      <label for="viewer">Viewer</label>
+      <div class="conttrols">
+        <button class="btns btn" id="remv_btn_customize"><img src="img/remove.svg" alt="remove"/></button>
+        <button class="btns btn" id="dowl_btn_customize"><img src="img/download.svg" alt="download"/></button>
+        <button class="btns btn" id="pdf_btn_customize"><img src="img/pdf.svg" alt="pdf"/></button>
+      </div>
+    </header>
+    <div class="imgs" id="imgsCustomize">
+
+    </div>
+  </aside>
+
+</div>
+
+
+<script src="js/customize.js"></script>

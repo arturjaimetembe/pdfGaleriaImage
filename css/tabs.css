@@ -1,0 +1,53 @@
+/* Basic styling for the tab container */
+.tabs-container {
+  width: 100%;
+  margin: 0px auto;
+  /* border: 1px solid #ccc; */
+  /* border-radius: 5px; */
+}
+
+/* Tab links styling */
+.tab-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center; /* Arrange tabs horizontally */
+  /* background-color: #fe6c6c;  */
+  /* border-bottom: 1px solid #ccc; */
+}
+
+.tab-link {
+  padding: 15px 35px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  color: #555;
+  background-color: #f1f1f1;
+  transition: background-color 0.3s;
+}
+
+.tab-link:last-child {
+  /* border-right: none; */
+}
+
+.tab-link:hover {
+  background-color: #ddd;
+}
+
+.tab-link.active {
+  background-color: #fff;
+  border-bottom: 1px solid #fff;
+   /* Create a "cut-out" effect for the active tab */
+  color: #333;
+}
+
+/* Tab content styling */
+.tab-content {
+  padding: 20px;
+  display: none; /* Hide inactive content by default */
+  border: 1px solid #ccc;
+}
+
+.tab-content.active {
+  display: block; /* Show active content */
+}
